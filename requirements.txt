@@ -1,0 +1,5 @@
+Flask
+google-cloud-secret-manager
+pg8000 # PostgreSQL driver
+google-cloud-aiplatform # For Vertex AI SDK
+numpy # For embedding processing
